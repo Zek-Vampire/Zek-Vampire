@@ -1,8 +1,13 @@
 name: Update GitHub profile stats
 
 on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "profile/**"
   schedule:
-    - cron: "0 0 * * *" # Daily at 00:00 UTC
+    - cron: "0 0 * * *" # Daily backup refresh
   workflow_dispatch:
 
 permissions:
