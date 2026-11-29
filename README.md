@@ -99,17 +99,16 @@ A platform focused on helping students discover hackathons, build teams, and sha
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=Zek-Vampire&include_all_commits=true&show_icons=true&theme=dark&hide_border=true&title_color=AAFF00&icon_color=AAFF00&v=20261129"
+    src="./profile/stats.svg"
     height="165"
     alt="GitHub Statistics"
   />
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zek-Vampire&layout=compact&theme=dark&hide_border=true&title_color=AAFF00&v=20261128"
+    src="./profile/top-langs.svg"
     height="165"
     alt="Top Languages"
   />
 </p>
-
 ## Developer Philosophy
 
 <h3 align="center">BUILD. BREAK. LEARN. REPEAT.</h3>
