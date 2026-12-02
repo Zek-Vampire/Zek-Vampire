@@ -9,6 +9,9 @@ on:
   schedule:
     - cron: "0 0 * * *" # Daily backup refresh
   workflow_dispatch:
+  repository_dispatch:
+    types:
+      - refresh-profile-stats
 
 permissions:
   contents: write
