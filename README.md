@@ -122,7 +122,7 @@ A platform focused on helping students discover hackathons, build teams, and sha
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=Zek-Vampire&theme=matrix&no-frame=true&no-bg=true&margin-w=4"
+    src="https://gitshine.com/trophy?username=Zek-Vampire&theme=matrix&no-frame=true&no-bg=true&margin-w=4"
     width="100%"
     alt="GitHub Profile Trophies"
   />
