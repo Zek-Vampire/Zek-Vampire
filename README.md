@@ -109,6 +109,25 @@ A platform focused on helping students discover hackathons, build teams, and sha
     alt="Top Languages"
   />
 </p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Zek-Vampire&theme=dark&hide_border=true&background=0D1117&ring=AAFF00&fire=AAFF00&currStreakLabel=AAFF00"
+    height="165"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+## GitHub Achievements
+
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=Zek-Vampire&theme=matrix&no-frame=true&no-bg=true&margin-w=4"
+    width="100%"
+    alt="GitHub Profile Trophies"
+  />
+</p>
+
 ## Developer Philosophy
 
 <h3 align="center">BUILD. BREAK. LEARN. REPEAT.</h3>
